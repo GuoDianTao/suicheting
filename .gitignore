@@ -1,0 +1,13 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+*.app/
+*.zip
+*.dylib
+.env
+*.mp3
+*.wav
+*.m4a
+*.movpkg/
